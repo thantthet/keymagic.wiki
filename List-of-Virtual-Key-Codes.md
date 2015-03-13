@@ -6,7 +6,7 @@ List of Virtual Key Codes used in the Keymagic Keyboard Layout Scripting.
 ## Details
 
 <table>
-  <tr><td>**Symbolic constant name**</td><td>**Value (hexadecimal)**</td><td>**Keyboard equivalent**</td></tr>
+  <tr><th>Symbolic constant name</th><th>Value (hexadecimal)</th><th>Keyboard equivalent</th></tr>
   <tr><td>VK_BACK</td><td>0x0008</td><td>BACKSPACE key</td></tr>
   <tr><td>VK_TAB</td><td>0x0009</td><td>TAB key</td></tr>
   <tr><td>VK_RETURN *or* VK_ENTER</td><td>0x000D</td><td>ENTER key</td></tr>
