@@ -1,11 +1,9 @@
-# List of Virtual Key Codes
-
-## Introduction
+# Introduction
 
 List of Virtual Key Codes used in the Keymagic Keyboard Layout Scripting.
 
 
-### Details
+## Details
 
 <table>
   <tr><td>**Symbolic constant name**</td><td>**Value (hexadecimal)**</td><td>**Keyboard equivalent**</td></tr>
