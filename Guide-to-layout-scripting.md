@@ -2,19 +2,19 @@
 
 You can make keyboard layout with KeyMagic layout script language.
 
-  - [Headers](LayoutScripting#Headers)
-  - [Variables](LayoutScripting#Variables)
-  - [Rules](LayoutScripting#Rules)
-  - [VirtualKeys](LayoutScripting#Virtual_Key_Code)
-  - [String Index](LayoutScripting#String_index)
-  - [Using matched context in output](LayoutScripting#Using_matched_context_in_output)
-  - [NULL Output](LayoutScripting#NULL_Output)
-  - [Match Any](LayoutScripting#Match_Any)
-  - [Not Of](LayoutScripting#Not_Of)
-  - [Switch](LayoutScripting#Switch)
-  - [Comments](LayoutScripting#Comments)
-  - [Escape in string](LayoutScripting#Escape_in_string)
-  - [Joining Lines](LayoutScripting#Joining_Lines)
+  - [Headers](Guide-to-layout-scripting#Headers)
+  - [Variables](Guide-to-layout-scripting#Variables)
+  - [Rules](Guide-to-layout-scripting#Rules)
+  - [VirtualKeys](Guide-to-layout-scripting#Virtual_Key_Code)
+  - [String Index](Guide-to-layout-scripting#String_index)
+  - [Using matched context in output](Guide-to-layout-scripting#Using_matched_context_in_output)
+  - [NULL Output](Guide-to-layout-scripting#NULL_Output)
+  - [Match Any](Guide-to-layout-scripting#Match_Any)
+  - [Not Of](Guide-to-layout-scripting#Not_Of)
+  - [Switch](Guide-to-layout-scripting#Switch)
+  - [Comments](Guide-to-layout-scripting#Comments)
+  - [Escape in string](Guide-to-layout-scripting#Escape_in_string)
+  - [Joining Lines](Guide-to-layout-scripting#Joining_Lines)
 
 
 # Details
