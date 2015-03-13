@@ -2,19 +2,19 @@
 
 You can make keyboard layout with KeyMagic layout script language.
 
-  - [Headers](Guide-to-layout-scripting#Headers)
-  - [Variables](Guide-to-layout-scripting#Variables)
-  - [Rules](Guide-to-layout-scripting#Rules)
+  - [Headers](Guide-to-layout-scripting#headers)
+  - [Variables](Guide-to-layout-scripting#variables)
+  - [Rules](Guide-to-layout-scripting#rules)
   - [VirtualKeys](Guide-to-layout-scripting#virtual-key-code)
   - [String Index](Guide-to-layout-scripting#string-index)
   - [Using matched context in output](Guide-to-layout-scripting#using-matched-context-in-output)
-  - [NULL Output](Guide-to-layout-scripting#NULL-Output)
-  - [Match Any](Guide-to-layout-scripting#Match-Any)
-  - [Not Of](Guide-to-layout-scripting#Not-Of)
-  - [Switch](Guide-to-layout-scripting#Switch)
-  - [Comments](Guide-to-layout-scripting#Comments)
-  - [Escape in string](Guide-to-layout-scripting#Escape-in-string)
-  - [Joining Lines](Guide-to-layout-scripting#Joining-Lines)
+  - [NULL Output](Guide-to-layout-scripting#null-output)
+  - [Match Any](Guide-to-layout-scripting#match-any)
+  - [Not Of](Guide-to-layout-scripting#not-of)
+  - [Switch](Guide-to-layout-scripting#switch)
+  - [Comments](Guide-to-layout-scripting#comments)
+  - [Escape in string](Guide-to-layout-scripting#escape-in-string)
+  - [Joining Lines](Guide-to-layout-scripting#joining-lines)
 
 
 # Details
