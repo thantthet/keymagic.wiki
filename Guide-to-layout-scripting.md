@@ -177,6 +177,7 @@ $vowels[=> $1 + ' is not a vowel'
 *Syntax:* `('%switch_name')`
 ```
 '=' => ('myswitch') // When user type '=', switch named myswitch's value is TRUE
+// following two rules will match only when value of myswitch is TRUE
 'z' + ('myswitch') => 'zee' // myswitch's value is now FALSE and print 'zee'
 'v' + ('myswitch') => 'vee' + ('myswitch') // myswitch's value is still TRUE and print 'vee'
 ```
