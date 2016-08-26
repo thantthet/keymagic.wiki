@@ -114,7 +114,7 @@ $string[1] => U1039
 
 If you use `*` instead of index, it will be considered as any of character from the string array.
 ```
-$string[=> "You typed" + $1
+$string[*] => "You typed" + $1
 ```
 
 When you used `*`, index of matched letter in LHS can be used in RHS.
