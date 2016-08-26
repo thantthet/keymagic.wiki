@@ -104,6 +104,7 @@ Above pattern will be matched only when the user press *CONTROL KEY*, *SHIFT KEY
 **Description:** You can match one character from the string variable specifying index.
 
 **Syntax:** `$var[%n]`
+
 %n is the index of character.
 
 ```
