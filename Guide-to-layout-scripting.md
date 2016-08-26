@@ -107,7 +107,7 @@ Above pattern will be matched only when the user press *CONTROL KEY*, *SHIFT KEY
 
 ```
 $string = "ABCDE"
-$string[1](%n]`) => U1039
+$string[1] => U1039
 ```
 
 If you use `*` instead of index, it will be considered as any of character from the string array.
@@ -119,10 +119,11 @@ When you used `*`, index of matched letter in LHS can be used in RHS.
 ```
 $small = 'zxcv'
 $cap = 'ZXCV'
-$small[*](*]) => $cap[// z to Z, x to X
-$small[*]($1]) + $small[=> $1 + $cap[$2](*])
+$small[*] => $cap[$1]
+// z to Z, x to X
+$small[*] + $small[*] => $1 + $cap[$2]
 // zx to zX, cv to cV
-$small[+ $cap[*](*]) => $1 + $small[+ $2
+$small[*] + $cap[*] => $1 + $small[$2] + $2
 // zZ to zzZ
 ```
 
@@ -130,7 +131,7 @@ $small[+ $cap[*](*]) => $1 + $small[+ $2
 
 *Description:* You can use matched context of LHS in the RHS.
 
-*Syntax:* `%context [ + %context ]($2]) => %n [ + %n]`
+*Syntax:* `%context [ + %context ] => %n [ + %n]`
 
 ```
 'will ' + 'this ' + 'swap' => $2 + $1 + $3
@@ -164,10 +165,10 @@ Note: You can still use '' or "" to have null output. `'abc' => '' `
 
 *Description:* Used with string arrays (variables). Will match any character except from the string array.
 
-*Syntax:* `$var[^](%pattern]`)`
+*Syntax:* `$var[^]`
 ```
 $vowels = 'aeiou'
-$vowels[=> $1 + ' is not a vowel'
+$vowels[^] => $1 + ' is not a vowel'
 ```
 
 ### Switch
