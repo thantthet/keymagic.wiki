@@ -1,5 +1,5 @@
 # Introduction
-KeyMagic is a front-end IME which aims for the languages that use complex Unicode encoding scripts (Myanmar, Khmer, Vietnamese ...). KeyMagic is used to be fast and light but much features. And supports complex patterns to customize the user inputs as you imagine.
+KeyMagic is a front-end IME which aims for the languages that use complex Unicode encoding scripts (Burmese, Khmer ...). KeyMagic is used to be fast and light but much features. And supports complex patterns to customize the user inputs as you imagine.
 
 # What can it do?
 Let's take look at the simplest one.
