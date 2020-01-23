@@ -36,9 +36,9 @@ You can make keyboard layout with KeyMagic layout script language.
 **/
 ```
 
-  - **Name:** Name of keyboard layout. `*` Implemented from v1.4
-  - **Icon:** Full path or relative path of icon file. `*` Implemented from v1.4
-  - **Description:** Description of the keyboard. `*` Implemented from v1.4
+  - **Name:** Name of keyboard layout. (Staring from v1.4)
+  - **Icon:** Full path or relative path of icon file. (Staring from v1.4)
+  - **Description:** Description of the keyboard. (Staring from v1.4)
   - **TRACK_CAPSLOCK:** Setting *false* to this option will ignore caps locks key. (default: true)
   - **SMART_BACKSPACE:** Backspace will acts as undo key that will restore to the most recent state before last user input. (default: false)
   - **EAT_KEYS:** When this option is *true*, any undefined keys will not have any output. (default: false)
