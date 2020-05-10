@@ -2,20 +2,22 @@
 
 You can make keyboard layout with KeyMagic layout script language.
 
-  - [Headers](Guide-to-layout-scripting#headers)
-  - [Variables](Guide-to-layout-scripting#variables)
-  - [Rules](Guide-to-layout-scripting#rules)
-  - [VirtualKeys](Guide-to-layout-scripting#virtual-key-code)
-  - [String Index](Guide-to-layout-scripting#string-index)
-  - [Using matched context in output](Guide-to-layout-scripting#using-matched-context-in-output)
-  - [NULL Output](Guide-to-layout-scripting#null-output)
-  - [Match Any](Guide-to-layout-scripting#match-any)
-  - [Not Of](Guide-to-layout-scripting#not-of)
-  - [Switch](Guide-to-layout-scripting#switch)
-  - [Comments](Guide-to-layout-scripting#comments)
-  - [Escape in string](Guide-to-layout-scripting#escape-in-string)
-  - [Joining Lines](Guide-to-layout-scripting#joining-lines)
+  - [Headers](#headers)
+  - [Variables](#variables)
+  - [Rules](#rules)
+  - [VirtualKeys](#virtual-key-code)
+  - [String Index](#string-index)
+  - [Using matched context in output](#using-matched-context-in-output)
+  - [NULL Output](#null-output)
+  - [Match Any](#match-any)
+  - [Not Of](#not-of)
+  - [Switch](#switch)
+  - [Comments](#comments)
+  - [Escape in string](#escape-in-string)
+  - [Joining Lines](#joining-lines)
 
+> ## Keyboard Editor
+> Use [kEditor](https://github.com/thantthet/keymagic/releases/tag/windows-editor-2.1.0.0) for writing new keyboard layouts and testing them.
 
 # Details
 
