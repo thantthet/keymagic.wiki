@@ -177,14 +177,14 @@ $vowels[^] => $1 + ' is not a vowel'
 
 ### Switch
 
-*Description:* Switches are internal boolean(true/false) values. You could use switches as deadkey. After switch value is changed to *TRUE*, *TRUE* value only valid for next input.
+*Description:* Switches are internal boolean(true/false) values. You could use switches as deadkey. After switch value is changed to *TRUE*, value becomes *FALSE* on next input.
 
 *Syntax:* `('%switch_name')`
 ```
-'=' => ('myswitch') // When user type '=', switch named myswitch's value is TRUE
-// following two rules will match only when value of myswitch is TRUE
-'z' + ('myswitch') => 'zee' // myswitch's value is now FALSE and print 'zee'
-'v' + ('myswitch') => 'vee' + ('myswitch') // myswitch's value is still TRUE and print 'vee'
+'=' => ('myswitch') // When user type '=', value of switch named `myswitch` becomes `TRUE`
+// following two rules will match only when value of `myswitch` is `TRUE`
+'z' + ('myswitch') => 'zee' // value of `myswitch` is becomes `FALSE` and print 'zee'
+'v' + ('myswitch') => 'vee' + ('myswitch') // value of `myswitch` is still `TRUE` and print 'vee'
 ```
 
 ### Comments
