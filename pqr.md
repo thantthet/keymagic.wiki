@@ -1,0 +1,1 @@
+GHSK-> "Government high school"
